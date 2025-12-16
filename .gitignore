@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+# Uncomment below if you want to allow different versions on install
+# package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+build/
+out/
+
+# .NET Build outputs
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
+
+# .NET specific
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# Test coverage
+coverage/
+
+# Test results and artifacts
+test-results/
+.nyc_output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+*.code-workspace
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Playwright
+playwright-report/
+.auth/
+
+# OS
+Thumbs.db
+*.tmp
